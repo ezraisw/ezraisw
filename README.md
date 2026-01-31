@@ -12,7 +12,7 @@
 
 <p align="center">
     <a href="https://git.io/streak-stats">
-        <img src="https://streak-stats.demolab.com?user=ezraisw&theme=transparent&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat&card_width=346" alt="ezraisw" />
+        <img src="https://github-readme-streak-stats.inspw.com/?user=ezraisw&theme=transparent&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat&card_width=346" alt="ezraisw" />
     </a>
 </p>
 
